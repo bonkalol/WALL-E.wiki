@@ -10,3 +10,9 @@ All about <code>sass</code> in QSTemplate.
 # [Gulp](https://github.com/bonkalol/QSTemplate-gulp/wiki/Gulp)
 All about <code>Gulp</code> in QSTemplate
 <hr>
+# [FAQ](https://github.com/bonkalol/QSTemplate-gulp/wiki/FAQ)
+FAQ
+<hr>
+# [Contributing](https://github.com/bonkalol/QSTemplate-gulp/wiki/contrib)
+How to Contributing
+<hr>
