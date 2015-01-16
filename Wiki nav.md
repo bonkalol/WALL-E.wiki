@@ -1,3 +1,6 @@
+# [Project architecture](https://github.com/bonkalol/QSTemplate-gulp/wiki/Jade)
+All about project <code>architecture</code> ( folder/file tree ) in QSTemplate.
+<hr>
 # [Jade](https://github.com/bonkalol/QSTemplate-gulp/wiki/Jade)
 All about <code>jade</code> in QSTemplate.
 <hr>
