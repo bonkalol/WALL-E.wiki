@@ -14,5 +14,5 @@ All about <code>Gulp</code> in QSTemplate
 FAQ
 <hr>
 # [Contributing](https://github.com/bonkalol/QSTemplate-gulp/wiki/contrib)
-How to Contributing
+Contribute rules
 <hr>
