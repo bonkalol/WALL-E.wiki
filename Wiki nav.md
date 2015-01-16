@@ -1,5 +1,5 @@
-# Jade[https://github.com/bonkalol/QSTemplate-gulp/wiki/Jade]
-All about <code>jade<code> in QSTemplate.
+# [Jade](https://github.com/bonkalol/QSTemplate-gulp/wiki/Jade)
+All about <code>jade</code> in QSTemplate.
 <hr>
 # Sass[https://github.com/bonkalol/QSTemplate-gulp/wiki/SASS]
 All about <code>sass</code> in QSTemplate.
